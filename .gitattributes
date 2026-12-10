@@ -1,0 +1,5 @@
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/boilerplate export-ignore
+/composer.lock export-ignore
+/test export-ignore
